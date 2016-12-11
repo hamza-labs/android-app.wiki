@@ -1,2 +1,2 @@
-Welcome to the LostThings wiki!
+Welcome to the LostThings wiki ... 
 
