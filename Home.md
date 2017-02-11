@@ -7,8 +7,6 @@ In this collaborative space, we will share with you how we build a modern native
 
 ### Table of Contents 
 ---------------------
-• [Lost Found Application Requirements]()
-
 • [UX]()
 
 • [Android App Architecture]()
@@ -16,6 +14,11 @@ In this collaborative space, we will share with you how we build a modern native
 • [Android Client Side]()
 
 • [Application Server Side]()
+
+• [Lost Found App User Guide]()
+
+• [Android UE Requirements]()
+
 
 
 
