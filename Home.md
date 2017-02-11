@@ -7,9 +7,17 @@ In this collaborative space, we will share with you how we build a modern native
 
 ### Table of Contents 
 ---------------------
-• [Lost Things Application Project Life Cycle]()
+• [Home]()
 
-• [Choosing Architecture of a Lost Found android mobile app]()
+• [UX]()
+
+• [Android App Architecture]()
+
+• [Android Client Side]()
+
+• [App Server Side]()
+
+
 
 
 
