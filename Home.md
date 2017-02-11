@@ -1,11 +1,11 @@
 
 
 ------------------------------------------
-Welcome to the LostThings Application wiki
+### Welcome to the Lost Found App App wiki
 ------------------------------------------
 In this collaborative space, we will share with you how we build a modern native android app. 
 
-## Table of Contents 
+### Table of Contents 
 ---------------------
 • [Lost Things Application Project Life Cycle]()
 
