@@ -7,8 +7,6 @@ In this collaborative space, we will share with you how we build a modern native
 
 ### Table of Contents 
 ---------------------
-• [Home]()
-
 • [UX]()
 
 • [Android App Architecture]()
