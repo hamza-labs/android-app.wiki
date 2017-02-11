@@ -2,7 +2,7 @@ Welcome to the LostThings Application wiki ...
 
 #### Introduction 
 -----------------
-In this collaborative space, we will share with you how we build a modern native android application. 
+In this collaborative space, we will share with you how we build a modern native android app. 
 
 Our Wiki contains : 
 
