@@ -1,2 +1,5 @@
 * [Home](https://github.com/m2ssio/LostThings/wiki)
 * [UX](https://github.com/m2ssio/lost/wiki/IHM-&-UX)
+* [Android App Architecture](https://github.com/m2ssio/lost/wiki/Android-App-Architecture)
+* [Android Client Side](https://github.com/m2ssio/lost/wiki/)
+* [App Server Side](https://github.com/m2ssio/lost/wiki/)
