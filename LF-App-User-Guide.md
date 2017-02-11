@@ -1,7 +1,6 @@
-****************************************
-# Lost Found User Guide
-****************************************
-
+-----------------------
+## Lost Found User Guide
+-----------------------
 1. Installer l'application
 
 2. Créer un compte soit classiquement soit avec G+ ou Facebook
