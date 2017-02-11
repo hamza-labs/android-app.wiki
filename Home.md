@@ -1,2 +1,12 @@
-Welcome to the LostThings wiki ... 
+Welcome to the LostThings Application wiki ... 
+
+#### Introduction 
+-----------------
+In this collaborative space, we will share with you how we build a native android application. 
+
+Our Wiki contains : 
+• [Lost Things Application Project Life Cycle]()
+• [Choosing Architecture of a Lost Found android mobile app]()
+
+
 
