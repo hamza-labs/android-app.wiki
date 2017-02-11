@@ -7,7 +7,7 @@
 
 3. L'utilisateur choisit entre déposer un objet trouvé ou chercher un objet perdu
 
-4. User have 2 choices:
+4. 3 Cas Possible:
 
  Si l'utilisateur trouve un objet il va publier un statut avec la photo de l'objet perdu et il choisit entre 'choose my current place or saisir ou il a trouvé l'objet'
 
