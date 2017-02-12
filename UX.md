@@ -1,2 +1,14 @@
+• UX: Ce que les clients ressentent en utilisant le produit.
 
-• [Lost Found wireframes for handsets in portrait]()
+• Fonctionnalités
+• Architecture de l’Information
+• Contenu
+• Conception
+• Entrées Utilisateur
+• Contexte Mobile
+• Usage
+• Confiance
+• Feedback
+• Aide
+• Social
+• Marketing
