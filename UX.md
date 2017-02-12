@@ -12,7 +12,7 @@ In this Part, we explain how we will define a modern UX/UI for our application.
 - Desirable
 - And Valuable
 
-<img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='150'>
+<img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='400'>
 
 ### 7 Pragmatic UX Techniques 🖌 
 
