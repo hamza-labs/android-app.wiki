@@ -1,18 +1,10 @@
-🖌 
-
 - In this Part, we explain how we will define a modern UX/UI for our application.
 
-🖌 
-
 - Reminder: UX is refers to a person's emotions and attitudes about using our Mobile Application and service. 
-
-🖌 
 
 - User experience design of our Application should be:
 
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
-
-🖌 
 
 - 7 Pragmatic UX Techniques 
 
@@ -26,6 +18,4 @@
 | 6. Simplify your forms | Don’t keep forms if not required and keep them very simple if they are required |
 | 7. Don’t confuse your users | Users have limited cognitive abilities. Don’t confuse them by asking them to perform multiple actions on a single page |
 
-🖌 
-
-Following these techniques will help in building flawless user experience.
+- Following these techniques will help in building flawless user experience.
