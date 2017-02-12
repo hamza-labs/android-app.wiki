@@ -1,4 +1,4 @@
-###Introduction
+###Introduction 🖌 
 - In this Part, we explain how we will define a modern UX/UI for our application.
 
 - Reminder: UX is refers to a person's emotions and attitudes about using our Mobile Application and service. 
@@ -8,12 +8,12 @@
 
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
 
-### 7 Pragmatic UX Techniques 
+### 7 Pragmatic UX Techniques 🖌 
 
 | Pragmatic UX Techniques  | Definition |
 | --- | --- |
 | 1. Design real-time | Following modern trends and micro interactions |
-| 2. Know your audience | Match the layout, font styles, overall design aesthetics with the audience’s expectations |
+| 2. Know your audience | Match the layout, font styles, overall design aesthetics with the audience’s expectations and personality|
 | 3. Keep it simple and consistent | Make navigation simple, interactive and easy to understand |
 | 4. Implement a visual hierarchy | Use bigger elements, contrasting backgrounds, or whitespace around elements that should draw user’s attention quickly |
 | 5. Provide instant and intuitive feedback | Use feedback messages to convey important information to users e.g. providing a simple animation for some action |
