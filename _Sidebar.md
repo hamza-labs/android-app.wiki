@@ -3,5 +3,5 @@
 * [Android App Architecture](https://github.com/m2ssio/lost/wiki/Android-App-Architecture)
 * [Android Client Side](https://github.com/m2ssio/lost/wiki/Android-Client-Side)
 * [Application Server Side](https://github.com/m2ssio/lost/wiki/App-Server-Side)
-* [Lost Found App User Guide](https://github.com/m2ssio/lost/wiki/LF-App-User-Guide)
+* [Lost Found App User Guide](https://github.com/m2ssio/lost/wiki/Lost-Found-User-Guide)
 * [Android UE Requirements](https://github.com/m2ssio/lost/wiki/Android-UE-Project-Requirements)
