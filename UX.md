@@ -1,12 +1,14 @@
+###Introduction
 - In this Part, we explain how we will define a modern UX/UI for our application.
 
 - Reminder: UX is refers to a person's emotions and attitudes about using our Mobile Application and service. 
 
+### User experience design Requirements
 - User experience design of our Application should be:
 
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
 
-- 7 Pragmatic UX Techniques 
+### 7 Pragmatic UX Techniques 
 
 | Pragmatic UX Techniques  | Definition |
 | --- | --- |
