@@ -1,7 +1,7 @@
 ------------------
 ### Introduction 
 ------------------
-In this part, we explain how we will define a modern UX/UI for our Lost Found Application.
+- In this part, we explain how we will define a modern UX/UI for our Lost Found Application.
 
 ```sh
 Reminder
