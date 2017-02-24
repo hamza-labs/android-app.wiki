@@ -14,7 +14,9 @@ Reminder
 
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
 
+----------------------------------------
 ### 7 Pragmatic UX Techniques To Respect
+----------------------------------------
 
 ```sh
 - Design real-time
