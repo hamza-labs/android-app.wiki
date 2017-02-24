@@ -32,3 +32,17 @@ Reminder
 ###  Wireframing The Lost Found App
 -----------------------------------
 
+- Lost Found App Screen Map on handsets
+
+- Lost Found App Screen Map on tablets, in landscape.
+
+https://developer.android.com/training/design-navigation/wireframing.html#choose-patterns
+
+------------------------------
+### Create Digital Wireframes
+------------------------------
+
+Lost Found Application wireframes, for handsets in portrait.
+
+
+Lost Found Application wireframes, for handsets in portrait.
