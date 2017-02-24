@@ -1,6 +1,6 @@
 * [Home](https://github.com/m2ssio/LostThings/wiki)
 * [UX | UI](https://github.com/m2ssio/lost/wiki/UX-%7C-UI)
-* [Android App Architecture](https://github.com/m2ssio/lost/wiki/Android-App-Architecture)
+* [Lost App Architecture](https://github.com/m2ssio/lost/wiki/Lost-App-Architecture)
 * [Android Client Side](https://github.com/m2ssio/lost/wiki/Android-Client-Side)
 * [Application Server Side](https://github.com/m2ssio/lost/wiki/App-Server-Side)
 * [Lost Found App User Guide](https://github.com/m2ssio/lost/wiki/Lost-Found-User-Guide)
