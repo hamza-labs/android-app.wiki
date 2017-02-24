@@ -2,7 +2,7 @@
 ## Lost Found User Guide
 -----------------------
 
-1. Installer l'application
+1. Installer l'application sur Play Store
 
 2. Créer un compte soit classiquement soit avec G+ ou Facebook
 
