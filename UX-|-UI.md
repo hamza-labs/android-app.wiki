@@ -3,9 +3,9 @@
 ------------------
 - In this part, we explain how we will define a modern UX/UI for our Lost Found Application.
 
-```sh
-Reminder
+- Reminder
 
+```sh
 1. UX is refers to a person's emotions and attitudes about using our Mobile Application and service. 
 2. UI is the space where interactions between humans and machines occur. 
 ```
