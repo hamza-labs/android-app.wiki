@@ -14,7 +14,7 @@ Reminder
 
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
 
-### We will respect this 7 Pragmatic UX Techniques
+### 7 Pragmatic UX Techniques To Respect
 
 - Design real-time
 - Know your audience
