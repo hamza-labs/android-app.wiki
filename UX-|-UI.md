@@ -16,6 +16,7 @@ Reminder
 
 ### 7 Pragmatic UX Techniques To Respect
 
+```sh
 - Design real-time
 - Know your audience
 - Keep it simple and consistent
@@ -23,4 +24,4 @@ Reminder
 - Provide instant and intuitive feedback
 - Simplify your forms
 - Don’t confuse your users
-
+```
