@@ -20,8 +20,9 @@ In this part, we explain how we will define a modern UX/UI for our Lost Found Ap
 2. UI is the space where interactions between humans and machines occur. 
 ```
 
-- User experience design of our Application should be:
-
+```sh
+User experience design of our Application should be:
+```
 <img src="https://raw.githubusercontent.com/m2ssio/lost/master/img/ux-1.png" width='700'>
 
 ----------------------------------------
