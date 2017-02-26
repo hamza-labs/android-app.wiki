@@ -42,7 +42,6 @@ https://developer.android.com/training/design-navigation/wireframing.html#choose
 ### Create Digital Wireframes
 ------------------------------
 
-Lost Found Application wireframes, for handsets in portrait.
+Lost Found Application wireframes, for handsets in portrait
 
-
-Lost Found Application wireframes, for handsets in portrait.
+Lost Found Application wireframes, for handsets in portrait
