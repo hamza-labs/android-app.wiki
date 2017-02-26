@@ -6,10 +6,10 @@ In this part, we explain how we will define a modern UX/UI for our Lost Found Ap
 ----------------------
 ### Tables of Contents
 
-- Reminder
-- 7 Pragmatic UX Techniques To Respect
-- Sketching & Paper Prototyping
-- Digital Prototyping
+- [Reminder](#reminder)
+- [7 Pragmatic UX Techniques To Respect](#7-pragmatic-ux-techniques-to-respect)
+- [Sketching and Paper Prototyping](#sketching-and-paper-prototyping)
+- [Digital Prototyping](#digital-prototyping)
 
 -------------
 ### Reminder
@@ -28,7 +28,6 @@ User experience design of our Application should be:
 ----------------------------------------
 ### 7 Pragmatic UX Techniques To Respect
 
-
 ```sh
 - Design real-time
 - Know your audience
@@ -40,18 +39,9 @@ User experience design of our Application should be:
 ```
 
 -----------------------------------
-###  Wireframing The Lost Found App
-
-
-- Lost Found App Screen Map on handsets
-
-- Lost Found App Screen Map on tablets, in landscape.
+### Sketching and Paper Prototyping
 
 https://developer.android.com/training/design-navigation/wireframing.html#choose-patterns
 
 -----------------------------------
-### Digital Wireframes for Lost App
-
-- Lost Found Application wireframes, for handsets in portrait
-
-- Lost Found Application wireframes, for handsets in portrait
+### Digital Prototyping 
