@@ -1,9 +1,19 @@
 ------------------
 ### Introduction 
 ------------------
-- In this part, we explain how we will define a modern UX/UI for our Lost Found Application.
+In this part, we explain how we will define a modern UX/UI for our Lost Found Application.
 
+----------------------
+### Tables of Contents
+----------------------
 - Reminder
+- 7 Pragmatic UX Techniques To Respect
+- Sketching & Paper Prototyping
+- Digital Prototyping
+
+-------------
+### Reminder
+-------------
 
 ```sh
 1. UX is refers to a person's emotions and attitudes about using our Mobile Application and service. 
@@ -38,9 +48,9 @@
 
 https://developer.android.com/training/design-navigation/wireframing.html#choose-patterns
 
-------------------------------
-### Create Digital Wireframes
-------------------------------
+-----------------------------------
+### Digital Wireframes for Lost App
+-----------------------------------
 
 Lost Found Application wireframes, for handsets in portrait
 
