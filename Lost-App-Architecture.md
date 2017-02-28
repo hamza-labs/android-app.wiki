@@ -1,6 +1,6 @@
 
 ---------------------------------------
-### Lost Found Application Architecture 
+## Lost Found Application Architecture 
 
 ```
 Lost is a Mobile app as an enterprise front end like LinkedIn Application for Example.
