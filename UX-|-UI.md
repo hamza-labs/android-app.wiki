@@ -41,7 +41,9 @@ User experience design of our Application should be:
 -----------------------------------
 ### Sketching and Paper Prototyping
 
-https://developer.android.com/training/design-navigation/wireframing.html#choose-patterns
+coming soon 
 
 -----------------------------------
 ### Digital Prototyping 
+
+coming soon 
