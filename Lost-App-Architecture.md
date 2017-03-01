@@ -3,8 +3,8 @@
 ## Lost Found Application Architecture 
 
 ```
-Lost is a Mobile app as an enterprise front end like LinkedIn 
-Application for Example.
+Lost is a Mobile app as an enterprise front end like LinkedIn,
+Uber and Other Celebrate Application.
 
 The Lost Found mobile app is really a front end to the backend 
 Lost Platform, which contains Founder’s Profile, Connections or services. 
