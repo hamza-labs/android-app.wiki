@@ -1,20 +1,6 @@
 ---------------------------------
 ## Android UE Project Requirements
 
-
-
-6. Au minimum un BroadcastReceiver dynamiquement enregistré avec registerReceiver
-
-7.
-
-8.  (communication Bluetooth/WiFi avec d'autres appareils Android) ou (alors de communication réseau avec un serveur).
-
-7. On pourra développer parallèlement si cela est nécessaire un serveur qui pourra être utilisé par l'application Android, ce serveur pouvant être réalisé avec le langage de son choix (langage dont il existe une implantation et bibliothèque standard libre utilisable sous Linux).
-
-8. 
-
-9. .``
-
 | Requirement   | Status |
 | ------------- |:-------------:|
 | 1. API 14        | Done |
