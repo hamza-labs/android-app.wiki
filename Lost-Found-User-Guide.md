@@ -2,13 +2,17 @@
 ## Lost Found User Guide
 -----------------------
 
+```
 1. Installer l'application sur Play Store
+```
 
+```
 2. Créer un compte soit classiquement soit avec G+ ou Facebook
+```
 
+```
 3. L'utilisateur choisit entre déposer un objet trouvé ou chercher un objet perdu
-
-4. Trois Cas Possible
+```
 
 ```sh
 • Si l'utilisateur trouve un objet il va publier un statut avec la photo
