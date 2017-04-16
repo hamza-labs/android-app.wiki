@@ -7,4 +7,3 @@
 * [Web Client Side](https://github.com/m2ssio/lost/wiki/web-Client-Side)
 * [Mobile Server Side](https://github.com/m2ssio/lost/wiki/Mobile-Server-Side)
 * [Lost Found App User Guide](https://github.com/m2ssio/lost/wiki/Lost-Found-User-Guide)
-* [Android UE Requirements](https://github.com/m2ssio/lost/wiki/Android-UE-Project-Requirements)
